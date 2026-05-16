@@ -1,0 +1,8 @@
+{
+  "Invalid token": "Invalid token",
+  "Token expired": "Token expired",
+  "Insufficient quota": "Insufficient quota",
+  "Rate limit exceeded": "Rate limit exceeded",
+  "No available channel": "No available channel",
+  "Unauthorized": "Unauthorized"
+}

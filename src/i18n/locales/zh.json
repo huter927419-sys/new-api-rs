@@ -1,0 +1,8 @@
+{
+  "Invalid token": "无效的令牌",
+  "Token expired": "令牌已过期",
+  "Insufficient quota": "配额不足",
+  "Rate limit exceeded": "请求过于频繁，请稍后再试",
+  "No available channel": "无可用渠道",
+  "Unauthorized": "未授权"
+}
